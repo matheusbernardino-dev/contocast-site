@@ -2,7 +2,7 @@
 
 Website multipáginas desenvolvido em **HTML5** e **CSS3** para o projeto de storytelling digital **ContoCast**, reunindo apresentação da marca, serviços, galeria visual, conteúdos multimédia (áudio e vídeo) e páginas institucionais.
 
-🔗 **Ver site ao vivo:** https://matheus69bernardino.github.io/contocast-site/
+🔗 **Ver site ao vivo:** https://matheusbernardino-dev.github.io/contocast-site/
 
 ## Páginas e estrutura
 
